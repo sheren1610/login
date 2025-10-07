@@ -1,0 +1,91 @@
+import 'package:flutter/material.dart';
+
+class ProfilScreen extends StatelessWidget {
+  const ProfilScreen({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      backgroundColor: Color.fromARGB(255, 245, 51, 229),
+      appBar: AppBar(
+        backgroundColor: const Color.fromARGB(255, 233, 30, 142),
+        title: Text("Profil"),
+      ),
+      body: Center(
+        child: ListView(
+          children: [
+        
+            Image.asset("asset/lambang.png",height: 200,),
+            Text("Nama",style: TextStyle(fontSize: 30,color: Colors.white,),),
+            Text("Alamat",style: TextStyle(fontSize: 15,color: Colors.white),),
+            Row(
+              mainAxisAlignment: MainAxisAlignment.center,
+              children: [
+              Icon(Icons.favorite),
+              Icon(Icons.favorite),
+              Icon(Icons.favorite),
+            ],),
+
+            Card(
+            child: 
+            ListTile(
+              leading: Icon(Icons.border_color),
+              title: Text("Username"),
+              subtitle: Text("Sheren Adelita Muktiwibawa Putri"),
+              trailing: Icon(Icons.arrow_circle_right),
+            ),
+            ),
+
+            Card(
+            child: ListTile(
+              leading: Icon(Icons.person),
+              title: Text("Email"),
+              subtitle: Text("abc12345@gmail.com"),
+              trailing: Icon(Icons.arrow_circle_right),
+            )
+            ),
+
+            Card(
+            child: ListTile(
+              leading: Icon(Icons.https),
+              title: Text("Old Password"),
+              subtitle: Text("suga123"),
+              trailing: Icon(Icons.arrow_circle_right),
+            )
+            ),
+
+             Card(
+            child: ListTile(
+              leading: Icon(Icons.https),
+              title: Text("New Password"),
+              subtitle: Text(" "),
+              trailing: Icon(Icons.arrow_circle_right),
+            )
+            ),
+
+             Card(
+            child: ListTile(
+              leading: Icon(Icons.local_pizza),
+              title: Text("Hobi"),
+              subtitle: Text("Makan"),
+              trailing: Icon(Icons.arrow_circle_right),
+            )
+            ),
+
+            Card(
+            child: ListTile(
+              leading: Icon(Icons.local_pizza),
+              title: Text("Hobi"),
+              subtitle: Text("Makan"),
+              trailing: Icon(Icons.arrow_circle_right),
+            )
+            ),
+
+
+            
+          ],
+          ),
+      ),
+    );
+  }
+}
