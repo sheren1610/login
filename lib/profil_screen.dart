@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 
 class ProfilScreen extends StatelessWidget {
-  const ProfilScreen({super.key});
+  const ProfilScreen({super.key, this.Username});
 
   @override
   Widget build(BuildContext context) {
@@ -9,13 +9,20 @@ class ProfilScreen extends StatelessWidget {
       backgroundColor: Color.fromARGB(255, 218, 216, 216),
       appBar: AppBar(
         backgroundColor: const Color.fromARGB(255, 255, 255, 255),
-        title: Text("PROFILE"),
+        title: Text("PROFILE $Username"),
       ),
       body: Center(
         child: ListView(
           children: [
         
             Image.asset("asset/lambang.png",height: 200,),
+
+            ElevatedButton(
+              onPressed: (){
+                Navigator.pop(context);
+              },
+              child: const Text("Kembali"),
+            ),
             
             Row(
               mainAxisAlignment: MainAxisAlignment.center,
@@ -24,7 +31,7 @@ class ProfilScreen extends StatelessWidget {
               Icon(Icons.favorite),
               Icon(Icons.favorite),
             ],),
-
+            
             Card(
             child: 
             ListTile(
