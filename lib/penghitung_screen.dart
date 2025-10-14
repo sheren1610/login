@@ -1,4 +1,7 @@
 import 'package:flutter/material.dart';
+import 'profil_screen.dart';
+import 'home_screen.dart';
+
 
 class PenghitungScreen extends StatefulWidget {
   const PenghitungScreen({super.key});
@@ -13,13 +16,28 @@ class _PenghitungScreenState extends State<PenghitungScreen> {
   menghitung(){
     setState(() {});
     nilai = nilai +1;
-    print("ini nilai = $nilai");
+    debugPrint("ini nilai = $nilai");
   }
+
+   void pindahProfil() {
+    Navigator.push(
+      context,
+      MaterialPageRoute(builder: (_) => const ProfilScreen()),
+    );
+  }
+  void pindahHome() {
+    Navigator.push(
+      context,
+      MaterialPageRoute(builder: (_) => const HomeScreen()),
+    );
+  }
+
+    
 
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-     backgroundColor: Colors.greenAccent,
+     backgroundColor: const Color.fromARGB(255, 245, 247, 246),
      body: Center(
        child: Column(
         mainAxisAlignment: MainAxisAlignment.center,
@@ -28,7 +46,16 @@ class _PenghitungScreenState extends State<PenghitungScreen> {
           ElevatedButton(
             onPressed: (){
             menghitung();
-          }, child: Text("Hitung"),),
+          },
+          child: Text("Hitung"),),
+          ElevatedButton(
+              onPressed: pindahProfil,
+              child: const Text("Halaman profile"),
+            ),
+          ElevatedButton(
+              onPressed: pindahHome,
+              child: const Text("Halaman Home"),
+            ),
         ],  
         ),
       ),

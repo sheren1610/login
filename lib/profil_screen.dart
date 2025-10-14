@@ -6,18 +6,17 @@ class ProfilScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: Color.fromARGB(255, 245, 51, 229),
+      backgroundColor: Color.fromARGB(255, 218, 216, 216),
       appBar: AppBar(
-        backgroundColor: const Color.fromARGB(255, 233, 30, 142),
-        title: Text("Profil"),
+        backgroundColor: const Color.fromARGB(255, 255, 255, 255),
+        title: Text("PROFILE"),
       ),
       body: Center(
         child: ListView(
           children: [
         
             Image.asset("asset/lambang.png",height: 200,),
-            Text("Nama",style: TextStyle(fontSize: 30,color: Colors.white,),),
-            Text("Alamat",style: TextStyle(fontSize: 15,color: Colors.white),),
+            
             Row(
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
